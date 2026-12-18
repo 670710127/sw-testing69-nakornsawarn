@@ -22,8 +22,7 @@ WhatsApp ประสบปัญหาการส่งและรับข�
 1. Amarin TV – Facebook-IG ล่มหนัก ผู้ใช้โพสต์-ส่งรูปไม่ได้ (https://www.amarintv.com/spotlight/business-marketing/565156)
 2. TNN Thailand – Facebook, IG และ WhatsApp ขัดข้องทั่วโลก (https://www.tnnthailand.com/tech/254944/) 
 3. Amarin TV – Meta ระบบล่มทั่วโลก กระทบ Facebook-IG-WhatsApp (https://www.amarintv.com/news/social/565155)
-4. Reuters – Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users (https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/) 
-5. BBC News – Meta says issues resolved after problems reported with Instagram, Facebook and WhatsApp (https://www.bbc.co.uk/news/live/crq8lekel478t)
+4. BBC News – Meta says issues resolved after problems reported with Instagram, Facebook and WhatsApp (https://www.bbc.co.uk/news/live/crq8lekel478t)
 
 ## 3. Error, Defect และ Failure
 

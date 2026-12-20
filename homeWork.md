@@ -55,14 +55,14 @@ WhatsApp ประสบปัญหาการส่งและรับข�
 
 ### แหล่งข้อมูลต่างๆ  
   - แถลงการณ์ของ Meta https://x.com/andymstone/status/2132453912850682344  
-  ข่าวทางไทย
+  #### ข่าวทางไทย
   - https://www.springnews.co.th/digital-tech/technology/866065
   - https://www.posttoday.com/ai-today/753329
   - https://www.efin.finance/th/stock/news/detail/I5xtAA  
-  ข่าวทางต่างประเทศ
+  #### ข่าวทางต่างประเทศ
   - https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users
   - https://www.nationthailand.com/news/general/40074614  
-  ผลกระทบฝั่งโฆษณาและ API
+  #### ผลกระทบฝั่งโฆษณาและ API
   - https://www.relevantaudience.com/meta/meta-outage-ads-manager-marketing-api-whatsapp-14-december-2026/
   - https://vandatateam.com/blog/meta-outage
 ## 4. หลุดจากขั้นไหนของ V-Model

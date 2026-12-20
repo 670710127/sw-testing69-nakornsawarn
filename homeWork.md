@@ -56,7 +56,7 @@ Failure : ผู้ใช้งานในหลายประเทศปร�
   - https://www.springnews.co.th/digital-tech/technology/866065
   - https://www.posttoday.com/ai-today/753329
   - https://www.efin.finance/th/stock/news/detail/I5xtAA
-  ข่างทางต่างประเทศ
+  ข่าวทางต่างประเทศ
   - https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users
   - https://www.nationthailand.com/news/general/40074614
   ผลกระทบฝั่งโฆษณาและ API

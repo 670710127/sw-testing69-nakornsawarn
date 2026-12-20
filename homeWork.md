@@ -40,9 +40,28 @@ WhatsApp ประสบปัญหาการส่งและรับข�
 4. BBC News – Meta says issues resolved after problems reported with Instagram, Facebook and WhatsApp (https://www.bbc.co.uk/news/live/crq8lekel478t)
 
 ## 3. Error, Defect และ Failure
+Error : ยังไม่สามารถยืนยันความผิดพลาดระดับบุคคลหรือทีมได้แน่ชัด เนื่องจาก Meta เปิดเผยเพียงว่าเป็น "ปัญหาทางเทคนิคในระบบภายใน"
+// อิงจากคำแถลงของ Andy Stone (หัวหน้าฝ่ายการสื่อสารของ Meta) https://x.com/andymstone/status/2132453912850682344 ยังไม่มีรายงาน Root Cause อย่างเป็นทางการ
 
-แยกให้ออกว่าในเรื่องนี้อะไรคืออะไร
+Defect/Bug : ยังไม่ทราบรายละเอียดระดับโค้ดหรือไฟล์ที่ผิดพลาด (Unconfirmed) แต่ในเชิงวิเคราะห์ คาดว่าเป็นข้อบกพร่องที่แฝงอยู่ในระบบภายในหรือชั้นบริการ/API ร่วมที่กระทบการประมวลผลของหลายแพลตฟอร์ม (รวมถึงการส่ง/รับข้อมูลของ Ads Manager และ WhatsApp Business Platform) และอาจรวมถึงจุดบกพร่องในการตรวจจับ/รายงานสถานะความผิดปกติ
 
+Failure : ผู้ใช้งานในหลายประเทศประสบปัญหาขณะใช้งานบริการของ Meta ในช่วงเวลาคาบเกี่ยวกัน (อ้างอิง Reuters สำนักข่าวระหว่างประเทศ, Zernio บริการ/เครื่องมือตั้งเวลาโพสต์ข้ามแพลตฟอร์ม และ CloudPang สื่อ/ผู้เขียนรายงานข่าวภาษาไทย ) โดยมีอาการหลักที่พบได้
+  1. Instagram & Facebook : หน้าฟีดไม่โหลด โพสต์รูปหรืออัปเดตอะไรไม่ได้ บางบัญชีหลุดทันทีเมื่อเกิดเหตุการณ์ดังกล่าว
+  2. ตัวจัดการโฆษณาพวก Meta Ads Manager : ตัวจัดการโฆษณาถูกรวนไปด้วยเนื่องจากบริการของเครือ Meta ล่มพร้อมกัน ทำให้ผู้ใช้ในเครือ Meta ยอดขายของธุรกิจลดลงหรือนั้นก็คือการทำให้ธุรกิจออนไลน์ถูกได้รับผลกระทบอย่างหนักเนื่องจากตัว Meta เชื่อมไปยังแพลตฟอร์มหลายอย่างที่จำเป็นสำหรับการสั่งซื้อ หรือยิงโฆษณาออนไลน์ 
+  3. WhatsApp : ส่งข้อความหรือใช้งานบางส่วนไม่ได้ในช่วงที่เกิดเหตุ
+
+แหล่งข้อมูลต่างๆ
+  - แถลงการณ์ของ Meta https://x.com/andymstone/status/2132453912850682344
+  ข่าวทางไทย
+  - https://www.springnews.co.th/digital-tech/technology/866065
+  - https://www.posttoday.com/ai-today/753329
+  - https://www.efin.finance/th/stock/news/detail/I5xtAA
+  ข่างทางต่างประเทศ
+  - https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users
+  - https://www.nationthailand.com/news/general/40074614
+  ผลกระทบฝั่งโฆษณาและ API
+  - https://www.relevantaudience.com/meta/meta-outage-ads-manager-marketing-api-whatsapp-14-december-2026/
+  - https://vandatateam.com/blog/meta-outage
 ## 4. หลุดจากขั้นไหนของ V-Model
 
 > หมายเหตุ: ณ วันที่ 16 ธ.ค. 2026 Meta ยังไม่เผยแพร่รายงาน root cause อย่างเป็นทางการ มีเพียงคำแถลงของ Andy Stone (VP ฝ่ายสื่อสาร) ว่า "a technical issue in an internal system disrupted some of our services ... This was not a cyber attack" [1][2] ดังนั้นการระบุขั้นด้านล่างเป็น **การวิเคราะห์ของกลุ่มจากข้อเท็จจริงที่มี** ไม่ใช่ข้อสรุปของ Meta

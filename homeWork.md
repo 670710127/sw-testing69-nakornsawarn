@@ -54,14 +54,14 @@ WhatsApp ประสบปัญหาการส่งและรับข�
   3. WhatsApp : ส่งข้อความหรือใช้งานบางส่วนไม่ได้ในช่วงที่เกิดเหตุ
 
 ### แหล่งข้อมูลต่างๆ  
-  - แถลงการณ์ของ Meta https://x.com/andymstone/status/2132453912850682344
+  - แถลงการณ์ของ Meta https://x.com/andymstone/status/2132453912850682344  
   ข่าวทางไทย
   - https://www.springnews.co.th/digital-tech/technology/866065
   - https://www.posttoday.com/ai-today/753329
-  - https://www.efin.finance/th/stock/news/detail/I5xtAA
+  - https://www.efin.finance/th/stock/news/detail/I5xtAA  
   ข่าวทางต่างประเทศ
   - https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users
-  - https://www.nationthailand.com/news/general/40074614
+  - https://www.nationthailand.com/news/general/40074614  
   ผลกระทบฝั่งโฆษณาและ API
   - https://www.relevantaudience.com/meta/meta-outage-ads-manager-marketing-api-whatsapp-14-december-2026/
   - https://vandatateam.com/blog/meta-outage
